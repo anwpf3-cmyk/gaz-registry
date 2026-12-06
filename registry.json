@@ -1,0 +1,6 @@
+{
+  "sites": {
+    "+":        { "url": "https://example.com" },
+    "home.gaz": { "url": "https://мой-сайт.vercel.app" }
+  }
+}
